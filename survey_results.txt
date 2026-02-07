@@ -1,0 +1,137 @@
+Age Distribution
+>   20-25: 6
+>   25-30: 20
+>   30-35: 28
+>   35-41: 54
+>   41-46: 46
+>   46-51: 36
+>   51-56: 12
+>   56-60: 4
+What is your gender? (206 responses)
+>	Male: 97.6%
+>	Female: 2.4%
+>	Prefer not to say: 0.0%
+Did you have a previous job? (206 responses)
+>	Yes: 96.6%
+>	No: 3.4%
+Which app do you work for? (206 responses - multiple selections possible)
+>	Ifood: 106 (51.5%)
+>	Uber: 94 (45.6%)
+>	99 Taxi: 37 (18%)
+>	Rappi: 38 (18.4%)
+>	In Drive: 38 (18.4%)
+>	Other: 163 (79.1%)
+How long have you been working on the app? (206 responses)
+>	Less than 6 months: 1.5%
+>	Less than 1 year: 2.4%
+>	Between 1 and 2 years: 6.3%
+>	Between 2 and 4 years: 26.2%
+>	More than 5 years: 63.6%
+What is your opinion on registration on the platform you work for? (206 responses)
+>	It was easy to register: 78.6%
+>	I had difficulties registering: 20.9%
+>	It's just a registration with your personal data: 0.5%
+Do you support the creation of local applications (e.g., for neighbourhoods, cities, or municipalities)? Would you join one? (206 responses)
+>	I support and would join one: 62.6%
+>	I support, but would not join one: 9.2%
+>	I do not support and would not join one: 6.3%
+>	I do not support, but, if necessary, I would join one: 21.8%
+What do you think would be necessary for the creation of a local application? (206 responses - multiple selections possible)
+>	Support from the city hall: 125 (60.7%)
+>	Fiscal incentives: 85 (41.3%)
+>	Support from local companies or stores: 113 (54.9%)
+>	Experience in application creation: 90 (43.7%)
+>	Experience in software utilization: 1 (0.5%)
+Do you consider yourself an entrepreneur? (206 responses)
+>	Yes: 63.6%
+>	No: 36.4%
+What attracts you most to app work? (206 responses - multiple selections possible)
+>	Salary: 70 (34%)
+>	Unemployment: 33 (16%)
+>	Flexibility: 152 (73.8%)
+>	Others: 44 (21.4%)
+Do you feel that this work provides you with more freedom than a job with a work card (formal contract)? (206 responses)
+>	Yes: 88.3%
+>	No: 11.7%
+Do you perceive this work as your own choice, or do you do it due to lack of alternatives? (206 responses)
+>	It is my own choice: 65.5%
+>	I did it due to lack of other alternatives: 34.5%
+Would you like to have a work card/CLT (formal employment) link? (206 responses)
+>	Yes: 34.5%
+>	No: 65.5%
+Are you entitled to benefits such as: (206 responses)
+>	Sickness benefit: 17%
+>	Retirement: 15.5%
+>	Unemployment insurance: 4.9%
+>	I have none: 62.6%
+Do you have any employment link? (206 responses)
+>	Yes: contract: 0.5%
+>	Yes: MEI/CNPJ: 49%
+>	Yes: CLT/work card: 12.6%
+>	No: 37.9%
+Is it your only source of income? (206 responses)
+>	Yes: 73.3%
+>	No: 26.7%
+How many hours a day do you generally work? (206 responses)
+>	Less than 6 hours per day: 5.8%
+>	From 6 to 8 hours per day: 18%
+>	From 8 to 10 hours per day: 27.7%
+>	From 10 to 12 hours per day: 26.7%
+>	Above 12 hours per day: 21.8%
+How many days a week do you work? (206 responses)
+>	5 days or less: 32.5%
+>	6 days per week: 48.5%
+>	7 days per week: 18.9%
+How do you consider your communication with the platform? (206 responses)
+>	Very good: 9.2%
+>	Good: 11.2%
+>	Medium: 33.5%
+>	Poor: 23.3%
+>	Terrible: 22.8%
+Do you think the platform pays you a fair amount? (206 responses)
+>	Yes: 2.9%
+>	No: 85.9%
+>	I'm not sure: 8.7%
+>	I like my salary, I know the criteria used but I don't understand them very well: 2.4%
+Do you know how the platform calculates your payment? (205 responses)
+>	More or less: 34.9%
+>	Yes: 23.8%
+>	No: 41.5%
+Do you contribute to the INSS (Social Security)? (206 responses)
+>	Yes: 63.1%
+>	No, but I have contributed in the past: 27.7%
+>	No, I have never contributed: 9.2%
+Have you ever suffered a work accident as a driver or delivery person, or do you know a colleague who has? (206 responses)
+>	I have suffered a work accident: 123 (59.7%)
+>	I have never suffered a work accident: 42 (20.4%)
+>	I know people who have suffered work accidents: 83 (40.3%)
+>	I don't know anyone who has suffered work accidents: 0 (0%)
+>	I have suffered accidents and know several colleagues from the profession: 1 (0.5%)
+Have you ever been blocked by the app? (206 responses)
+>	No: 39.3%
+>	Yes, once: 28.6%
+>	Yes, more than once: 31.6%
+>	Yes, once on Ifood, if you make 3 mistakes the platform blocks you permanently: 0.5%
+If you have been blocked by the app, can you state the reason? (205 responses)
+>	I was never blocked: 39%
+>	I was blocked and do not know the reason: 53.7%
+>	I was blocked because I needed to be absent for personal reasons: 4.9%
+>	I was blocked for having suffered an accident: 2.4%
+Do you consider that your work has any of these characteristics? (You can select more than one option) (206 responses)
+>	Exhaustive work hours: 132 (64.1%)
+>	Degrading working conditions: 136 (66%)
+>	Restriction of movement due to debt with the employer: 23 (11.2%)
+>	Forced labour: 40 (19.4%)
+Do you think forms of organization such as associations and unions are necessary for drivers and delivery people? (206 responses)
+>	Yes: 68.4%
+>	No: 18.4%
+>	I'm not sure: 12.6%
+>	It would be essential: 0.5%
+Are you in favour of the regulation of app work currently being discussed in complementary bill No. 12 of 2024? Do you think the minimum floor is sufficient? (206 responses)
+>	Yes, I am in favour and think the minimum floor is sufficient: 7.8%
+>	Yes, I am in favour, but I think the minimum floor is not sufficient: 41.3%
+>	No, I am against the complementary bill: 25.7%
+>	I have no knowledge about the complementary bill: 25.2%
+Do you know how the app uses your personal data? (206 responses)
+>	Yes: 11.7%
+>	No: 88.3%
